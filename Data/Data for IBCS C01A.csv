@@ -1,0 +1,8 @@
+View,Year,Scenario,Total_kEUR,Software,Service,Training,Consulting,Other,Public sector,Finance industry,Consumer goods,Retail,Engineering,USA,Germany,Japan,Rest of Europe,Rest of World
+By business area,2022,AC,74.9,29.1,16,0.9,22.4,6.5,,,,,,,,,,
+By business area,2023,AC,79.9,31.9,18.8,2.9,22.4,3.9,,,,,,,,,,
+By business area,2024,AC,100.6,40.8,24.2,5.1,25.3,5.2,,,,,,,,,,
+By business area,2025,AC,101.9,40.2,26.7,7.7,22.4,4.9,,,,,,,,,,
+By business area,2026,PL,114.1,49.3,28.7,8.6,20.2,7.3,,,,,,,,,,
+By industry,2025,AC,101.9,,,,,9.2,35.3,19.8,14.3,15.9,7.4,,,,,
+By region,2025,AC,101.9,,,,,,,,,,,32.5,17.7,12.4,10.7,28.6

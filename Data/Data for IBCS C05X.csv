@@ -1,0 +1,15 @@
+Year;Month;Actual_kEUR;Forecast_kEUR;Plan_kEUR
+2025;Jan;15;;11
+2025;Feb;13;;10
+2025;Mar;17;;10
+2025;Apr;7;;10
+2025;May;5;;10
+2025;Jun;6;;10
+2025;Jul;11;;15
+2025;Aug;9;;14
+2025;Sep;;26;15
+2025;Oct;;22;15
+2025;Nov;;18;15
+2025;Dec;;29;19
+2025;Full year;83;95;154
+2024;Full year;174;;
